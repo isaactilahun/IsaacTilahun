@@ -17,11 +17,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/csc301-2026-f/20-AMD-Schola"><img alt="AMD Schola: reinforcement learning for Godot" src="images/schola.png" width="276"></a>
-  <a href="https://github.com/IsaacTilahun/Isaacs-CS-Helpers"><img alt="CS Course Helpers: 75 interactive visualizers" src="images/helpers.png" width="276"></a>
-  <a href="https://isaactilahun.com/projects/mysh/"><img alt="mysh: a Unix shell and chat server in C" src="images/mysh.png" width="276"></a>
-  <a href="https://github.com/IsaacTilahun/Candles-and-Monsters"><img alt="Candles and Monsters: a game in RISC-V assembly" src="images/candles.png" width="276"></a>
-  <a href="https://github.com/IsaacTilahun/ASL-Learning-Hub"><img alt="ASL Learning Hub: scores hand signs live in the browser" src="images/asl.png" width="276"></a>
+  <a href="https://github.com/csc301-2026-f/20-AMD-Schola"><img alt="AMD Schola: reinforcement learning for Godot" src="images/schola.png" width="270"></a>
+  <a href="https://github.com/IsaacTilahun/Isaacs-CS-Helpers"><img alt="CS Course Helpers: 75 interactive visualizers" src="images/helpers.png" width="270"></a>
+  <a href="https://isaactilahun.com/projects/mysh/"><img alt="mysh: a Unix shell and chat server in C" src="images/mysh.png" width="270"></a>
+  <a href="https://github.com/IsaacTilahun/Candles-and-Monsters"><img alt="Candles and Monsters: a game in RISC-V assembly" src="images/candles.png" width="270"></a>
+  <a href="https://github.com/IsaacTilahun/ASL-Learning-Hub"><img alt="ASL Learning Hub: scores hand signs live in the browser" src="images/asl.png" width="270"></a>
 </p>
 
 <p align="center">
