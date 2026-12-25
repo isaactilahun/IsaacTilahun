@@ -28,5 +28,3 @@
   <img alt="GitHub contributions in the past year" src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fgithub.com%2Fusers%2FIsaacTilahun%2Fcontributions&search=(%5B0-9%2C%5D%2B)%5Cs%2Bcontributions&replace=%241&label=contributions%2C%20past%20year&style=flat&labelColor=30363d&color=238636">
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=IsaacTilahun&label=profile+views&color=8957e5&style=flat">
 </p>
-
-<p align="center"><sub>The banner is a real merge sort on 128 slices of my name. <a href="https://isaactilahun.github.io/Isaacs-CS-Helpers/csc148-visualized/recursive-sorting.html">See how it works</a>.</sub></p>
